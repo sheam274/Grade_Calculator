@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <nav><span class="logo">Sheam Coaching</span><a href="#calc">Calculator</a></nav>
+        <h1>Calculate your grade in just one click</h1>
+        <p>Put your SSC / HSC marks and get grade.</p>
+    </header>
+
+    <main>
+        <section id="calc" class="card">
+            <h2>put your marks</h2>
+            <input id="mark" type='number' min='0' max='100' placeholder='0 - 100'/>
+            <button id="btn">Calculate</button>
+            <div id="out" class="result"></div>
+        </section>
+
+        <section class="tips">
+            <h2>Grade Chart</h2>
+            <ul>
+            <li>A+ : 80 - 100</li>
+            <li>A : 70 - 79</li>
+            <li>A- : 60 - 69</li>
+            <li>B : 50 - 59</li>
+            <li>C : 40 - 49</li>
+            <li>D : 33 - 39</li>
+            <li>F : 0 - 32</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+            <p>Made with ❤️ by <a href="https://youtube.com/@sheamcoaching" target="_blank">Sheam Coaching</a></p>
+        </footer>
+        <script src="./app.js"></script>
+</body>
+</html>
